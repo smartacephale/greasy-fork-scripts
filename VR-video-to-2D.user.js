@@ -1,13 +1,15 @@
 // ==UserScript==
 // @name         VR video to 2D
-// @namespace    https://github.com/smartacephale/greasy-fork-scripts/
+// @namespace    https://greasyfork.org/en/users/1671084-violent-orangutan
 // @version      2.0.5
 // @description  WebGL2 rectilinear viewport overlay for VR, fisheye, and equirectangular HTML5 video players with drag-look, scroll-zoom, and timed error alerts.
-// @author       orangutan
+// @author       violent-orangutan
 // @match        *://*/*
 // @run-at       document-idle
 // @grant        none
 // @license      MIT
+// @homepage     https://greasyfork.org/en/scripts/609624-vr-video-to-2d
+// @homepageURL  https://greasyfork.org/en/scripts/609624-vr-video-to-2d
 // @source       https://github.com/smartacephale/greasy-fork-scripts
 // @supportURL   https://github.com/smartacephale/greasy-fork-scripts/issues
 // ==/UserScript==
